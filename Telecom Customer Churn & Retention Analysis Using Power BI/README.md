@@ -62,6 +62,8 @@ Charts & Visualisations:
 - Customer Distribution by Payment Method (Donut Chart)
 - Customer Tenure Group Analysis (Line Chart)
 - Other customer churn and service comparison charts available on the page.
+  
+<img width="1276" height="713" alt="image" src="https://github.com/user-attachments/assets/4d0ed33f-b94b-4971-b8ec-3171d2124d7e" />
 
 ## Page 2: Customer Retention & Service Analysis
 This page focuses on customer retention and service-related insights.
@@ -81,6 +83,7 @@ Charts & Visualisations:
 - Support Channel Distribution (Donut Chart)
 - Customer Churn Analysis by Technical Support
 
+<img width="1275" height="716" alt="image" src="https://github.com/user-attachments/assets/9bae94bf-6b1d-4df4-bb04-1f7b56f252a8" />
 
 ## Power BI Concepts Used
 
