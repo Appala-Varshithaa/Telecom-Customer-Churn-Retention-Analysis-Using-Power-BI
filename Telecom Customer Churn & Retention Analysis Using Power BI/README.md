@@ -37,21 +37,10 @@ The main objective is to understand customer behaviour, identify churn patterns,
 
 ## Calculated Measures
 
-<img src="https://github.com/user-attachments/assets/543e18ea-76bf-46e7-b4da-b854c29d6aca" width="360" alt="Image 1">
+<img width="867" height="837" alt="Screenshot 2026-11-29 113257" src="https://github.com/user-attachments/assets/9ce4266c-5920-49cb-86ff-b5e051343717" />
 
-<img src="https://github.com/user-attachments/assets/1998d4e4-0316-4c1f-ab87-abc0b2c45d58" width="332" alt="Image 2">
+<img width="770" height="836" alt="Screenshot 2026-11-29 113326" src="https://github.com/user-attachments/assets/a5759f38-3ef3-4980-8d8b-a6d8848b9fc7" />
 
-<img src="https://github.com/user-attachments/assets/3f604e61-4197-45f7-aa92-7fff79b63201" width="355" alt="Image 3">
-
-<img src="https://github.com/user-attachments/assets/14189102-6205-4d1e-ad36-8f1f43e3690a" width="215" alt="Image 4">
-
-<img src="https://github.com/user-attachments/assets/2995518d-60f2-433c-98db-2bc0b2c45d58" width="302" alt="Image 5">
-
-<img src="https://github.com/user-attachments/assets/5a059937-73e4-4bd2-b8fd-b4e8b0905189" width="300" alt="Image 6">
-
-<img src="https://github.com/user-attachments/assets/51fdcc4b-4b6d-4d56-ad5b-1b8b31fbeb4f" width="267" alt="Image 7">
-
-<img src="https://github.com/user-attachments/assets/cc747425-59b2-4965-811a-13131adc2552" width="422" alt="Image 8">
 
 ## Dashboard Pages
 
