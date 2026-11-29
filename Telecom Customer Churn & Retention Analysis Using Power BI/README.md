@@ -39,6 +39,7 @@ The main objective is to understand customer behaviour, identify churn patterns,
 
 <img width="516" height="875" alt="Screenshot 2026-11-29 113821" src="https://github.com/user-attachments/assets/498b4763-0d14-4c1d-a446-c4ba9e60e859" />
 
+
 <img width="480" height="170" alt="Screenshot 2026-11-29 113830" src="https://github.com/user-attachments/assets/1aeeda44-7c39-4850-bf79-de677d9316ac" />
 
 
