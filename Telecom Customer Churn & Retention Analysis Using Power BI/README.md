@@ -42,6 +42,10 @@ The main objective is to understand customer behaviour, identify churn patterns,
 
 <img width="480" height="170" alt="Screenshot 2026-11-29 113830" src="https://github.com/user-attachments/assets/64cb0109-f7fa-48ca-a948-7ba505327aa5" />
 
+## Calculated Columns
+
+<img width="576" height="722" alt="image" src="https://github.com/user-attachments/assets/3bbc56a3-ae59-4be7-9afa-e295b57755a6" />
+
 
 ## Dashboard Pages
 
