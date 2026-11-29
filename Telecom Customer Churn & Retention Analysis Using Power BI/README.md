@@ -37,9 +37,9 @@ The main objective is to understand customer behaviour, identify churn patterns,
 
 ## Calculated Measures
 
-<img width="532" height="888" alt="Screenshot 2026-11-29 114049" src="https://github.com/user-attachments/assets/2f6e271e-39bc-4da7-9a2f-8169a19b9169" />
+<img width="516" height="875" alt="Screenshot 2026-11-29 113821" src="https://github.com/user-attachments/assets/498b4763-0d14-4c1d-a446-c4ba9e60e859" />
 
-<img width="481" height="177" alt="Screenshot 2026-11-29 114058" src="https://github.com/user-attachments/assets/0fa267b1-3e82-44d5-8f45-f9d57b1edb21" />
+<img width="480" height="170" alt="Screenshot 2026-11-29 113830" src="https://github.com/user-attachments/assets/1aeeda44-7c39-4850-bf79-de677d9316ac" />
 
 
 ## Dashboard Pages
